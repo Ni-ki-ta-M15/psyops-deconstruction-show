@@ -1,4 +1,4 @@
-"""Сервер для шоу «Голий король». Залежностей немає, потрібен лише Python 3.
+"""Сервер для презентації міжнародної олімпіади №13 «Голий король». Залежностей немає, потрібен лише Python 3.
 Запуск: python server.py   (або подвійний клік на start.bat / start.command)
 Порт можна змінити: python server.py 9000"""
 import http.server, socketserver, sys, os, socket, webbrowser, threading
